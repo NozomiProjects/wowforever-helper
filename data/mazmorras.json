@@ -1,0 +1,282 @@
+[
+    {
+        "nombre":  "Hall of Thanes",
+        "nivelMin":  13,
+        "nivelMax":  18,
+        "tiempoMin":  30,
+        "esNueva":  true,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Sima Ígnea",
+        "nivelMin":  13,
+        "nivelMax":  18,
+        "tiempoMin":  25,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Ruins of Lordaeron",
+        "nivelMin":  15,
+        "nivelMax":  20,
+        "tiempoMin":  30,
+        "esNueva":  true,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Cuevas de los Lamentos",
+        "nivelMin":  17,
+        "nivelMax":  24,
+        "tiempoMin":  60,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Las Minas de la Muerte",
+        "nivelMin":  17,
+        "nivelMax":  26,
+        "tiempoMin":  35,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Castillo de Colmillo Oscuro",
+        "nivelMin":  22,
+        "nivelMax":  30,
+        "tiempoMin":  35,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Excavation Site: Wetlands",
+        "nivelMin":  24,
+        "nivelMax":  29,
+        "tiempoMin":  35,
+        "esNueva":  true,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Cavernas de Brazanegra",
+        "nivelMin":  24,
+        "nivelMax":  32,
+        "tiempoMin":  40,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Las Mazmorras",
+        "nivelMin":  24,
+        "nivelMax":  32,
+        "tiempoMin":  25,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "City of Dalaran",
+        "nivelMin":  28,
+        "nivelMax":  33,
+        "tiempoMin":  35,
+        "esNueva":  true,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Horado Rajacieno",
+        "nivelMin":  29,
+        "nivelMax":  38,
+        "tiempoMin":  45,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Gnomeregan",
+        "nivelMin":  29,
+        "nivelMax":  38,
+        "tiempoMin":  60,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Monasterio Escarlata: Cementerio",
+        "nivelMin":  30,
+        "nivelMax":  38,
+        "tiempoMin":  20,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Monasterio Escarlata: Biblioteca",
+        "nivelMin":  33,
+        "nivelMax":  41,
+        "tiempoMin":  20,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "The Drowned City",
+        "nivelMin":  35,
+        "nivelMax":  40,
+        "tiempoMin":  40,
+        "esNueva":  true,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Monasterio Escarlata: Armería",
+        "nivelMin":  36,
+        "nivelMax":  44,
+        "tiempoMin":  20,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Zahúrda Rajacieno",
+        "nivelMin":  37,
+        "nivelMax":  46,
+        "tiempoMin":  45,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Monasterio Escarlata: Catedral",
+        "nivelMin":  38,
+        "nivelMax":  46,
+        "tiempoMin":  20,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Krol\u0027dok Stronghold",
+        "nivelMin":  40,
+        "nivelMax":  45,
+        "tiempoMin":  40,
+        "esNueva":  true,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Uldaman",
+        "nivelMin":  41,
+        "nivelMax":  51,
+        "tiempoMin":  55,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Zul\u0027Farrak",
+        "nivelMin":  44,
+        "nivelMax":  54,
+        "tiempoMin":  45,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Maraudon",
+        "nivelMin":  46,
+        "nivelMax":  55,
+        "tiempoMin":  60,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Alcaz Prison",
+        "nivelMin":  48,
+        "nivelMax":  53,
+        "tiempoMin":  35,
+        "esNueva":  true,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Templo Sumergido",
+        "nivelMin":  50,
+        "nivelMax":  60,
+        "tiempoMin":  60,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Profundidades de Roca Negra",
+        "nivelMin":  52,
+        "nivelMax":  60,
+        "tiempoMin":  90,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "La Masacre Este",
+        "nivelMin":  54,
+        "nivelMax":  60,
+        "tiempoMin":  35,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Blackmaw Hold",
+        "nivelMin":  55,
+        "nivelMax":  60,
+        "tiempoMin":  45,
+        "esNueva":  true,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Cumbre de Roca Negra Inferior",
+        "nivelMin":  55,
+        "nivelMax":  60,
+        "tiempoMin":  60,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "La Masacre Oeste",
+        "nivelMin":  56,
+        "nivelMax":  60,
+        "tiempoMin":  45,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "La Masacre Norte",
+        "nivelMin":  56,
+        "nivelMax":  60,
+        "tiempoMin":  40,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Shaper\u0027s Terrace",
+        "nivelMin":  58,
+        "nivelMax":  60,
+        "tiempoMin":  45,
+        "esNueva":  true,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Scholomance",
+        "nivelMin":  58,
+        "nivelMax":  60,
+        "tiempoMin":  55,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Stratholme: Puerta principal",
+        "nivelMin":  58,
+        "nivelMax":  60,
+        "tiempoMin":  55,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Stratholme: Entrada de servicio",
+        "nivelMin":  58,
+        "nivelMax":  60,
+        "tiempoMin":  50,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    },
+    {
+        "nombre":  "Cumbre de Roca Negra Superior",
+        "nivelMin":  59,
+        "nivelMax":  60,
+        "tiempoMin":  60,
+        "esNueva":  false,
+        "guia":  "https://classicwowforever.com/es/dungeons/"
+    }
+]

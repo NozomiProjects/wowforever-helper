@@ -1,0 +1,74 @@
+[
+  {
+    "id": "lvl-quests-1",
+    "titulo": "Completar misiones de zona pendientes",
+    "categoria": "nivel",
+    "minutos": 30,
+    "prioridad": 1,
+    "condiciones": { "nivelMin": 1, "nivelMax": 59 }
+  },
+  {
+    "id": "lvl-dungeon",
+    "titulo": "Hacer una mazmorra acorde a tu nivel",
+    "categoria": "nivel",
+    "minutos": 45,
+    "prioridad": 2,
+    "condiciones": { "nivelMin": 15, "nivelMax": 59 }
+  },
+  {
+    "id": "gear-vendor-check",
+    "titulo": "Revisar casa de subastas por mejoras baratas de equipo",
+    "categoria": "equipo",
+    "minutos": 15,
+    "prioridad": 3,
+    "condiciones": { "nivelMin": 10, "itemLevelMax": 60 }
+  },
+  {
+    "id": "gear-dungeon-farm",
+    "titulo": "Farmear mazmorra para piezas de equipo",
+    "categoria": "equipo",
+    "minutos": 60,
+    "prioridad": 2,
+    "condiciones": { "nivelMin": 60, "itemLevelMin": 50, "itemLevelMax": 90 }
+  },
+  {
+    "id": "gear-raid",
+    "titulo": "Preparar y hacer raid semanal",
+    "categoria": "equipo",
+    "minutos": 120,
+    "prioridad": 1,
+    "condiciones": { "nivelMin": 60, "itemLevelMin": 80 }
+  },
+  {
+    "id": "prof-cooldowns",
+    "titulo": "Usar cooldowns diarios de profesión",
+    "categoria": "profesiones",
+    "minutos": 10,
+    "prioridad": 3,
+    "condiciones": { "nivelMin": 10 }
+  },
+  {
+    "id": "prof-skillup",
+    "titulo": "Subir nivel de una profesión de recolección",
+    "categoria": "profesiones",
+    "minutos": 40,
+    "prioridad": 3,
+    "condiciones": { "nivelMin": 5 }
+  },
+  {
+    "id": "rep-dailies",
+    "titulo": "Misiones diarias de reputación",
+    "categoria": "reputación",
+    "minutos": 30,
+    "prioridad": 2,
+    "condiciones": { "nivelMin": 60 }
+  },
+  {
+    "id": "ach-example",
+    "titulo": "Ejemplo: completar un logro pendiente (cambia el ID por uno real)",
+    "categoria": "logros",
+    "minutos": 30,
+    "prioridad": 4,
+    "condiciones": { "nivelMin": 10, "logroFaltanteId": 6 }
+  }
+]

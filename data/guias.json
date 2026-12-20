@@ -1,0 +1,22 @@
+{
+    "plantillaUrl":  "https://www.wowhead.com/forever/guides/classes/{slug}",
+    "urlEspanol":  "https://classicwowforever.com/es/class-guides/",
+    "clases":  {
+                   "Guerrero":  "warrior",
+                   "Paladín":  "paladin",
+                   "Cazador":  "hunter",
+                   "Pícaro":  "rogue",
+                   "Sacerdote":  "priest",
+                   "Chamán":  "shaman",
+                   "Mago":  "mage",
+                   "Brujo":  "warlock",
+                   "Druida":  "druid"
+               },
+    "guia":  {
+                 "titulo":  "Guía de clase: rotación, talentos y estadísticas",
+                 "categoria":  "nivel",
+                 "minutos":  15,
+                 "prioridad":  3,
+                 "nivelMin":  1
+             }
+}
